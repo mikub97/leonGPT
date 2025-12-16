@@ -1,0 +1,22 @@
+[
+  {
+    "role": "user",
+    "content": "vhgvgh",
+    "time": "2025-12-16T09:58:26.016030"
+  },
+  {
+    "role": "assistant",
+    "content": "Error from OpenAI API: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+    "time": "2025-12-16T09:58:26.016175"
+  },
+  {
+    "role": "user",
+    "content": "jnnjnmjmn",
+    "time": "2025-12-16T10:07:27.892536"
+  },
+  {
+    "role": "assistant",
+    "content": "Error from OpenAI API: \n\nYou tried to access openai.ChatCompletion, but this is no longer supported in openai>=1.0.0 - see the README at https://github.com/openai/openai-python for the API.\n\nYou can run `openai migrate` to automatically upgrade your codebase to use the 1.0.0 interface. \n\nAlternatively, you can pin your installation to the old version, e.g. `pip install openai==0.28`\n\nA detailed migration guide is available here: https://github.com/openai/openai-python/discussions/742\n",
+    "time": "2025-12-16T10:07:27.892617"
+  }
+]

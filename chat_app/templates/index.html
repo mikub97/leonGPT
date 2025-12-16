@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+  <div class="row">
+    <div class="col-md-8 offset-md-2">
+      <div id="messages" class="mb-3" style="min-height:300px; border:1px solid #ddd; padding:12px; overflow:auto; background:#f8f9fa;"></div>
+
+      <div class="input-group">
+        <textarea id="prompt" class="form-control" rows="2" placeholder="Type your message..."></textarea>
+        <button id="sendBtn" class="btn btn-primary">Send</button>
+      </div>
+    </div>
+  </div>
+{% endblock %}
